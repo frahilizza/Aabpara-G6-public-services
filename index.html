@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aabpara Public Services Map | G-6 Islamabad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="panel">
+    <header class="brand">
+      <h1>Aabpara Public Services</h1>
+      <p>Government offices and public service centres around Aabpara Market, G-6, Islamabad</p>
+    </header>
+
+    <div class="controls">
+      <label for="search">Find a service</label>
+      <input id="search" type="search" placeholder="e.g. passport, CNIC, gas bill">
+
+      <label for="category">Category</label>
+      <select id="category"><option value="All">All categories</option></select>
+    </div>
+
+    <p id="status" class="status">Loading offices…</p>
+    <ul id="list" class="list"></ul>
+
+    <footer class="foot">
+      Click anywhere on the map to find offices within 300 m (PostGIS spatial query).<br>
+      Assignment 3, Web GIS. Frahil Izza
+    </footer>
+  </aside>
+
+  <main id="map" aria-label="Map of Aabpara public service offices"></main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
